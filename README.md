@@ -1,0 +1,2 @@
+# Task-3-Cyber-Security-Internship-Web-Application-Security-Apex-Planet
+🐛 Installed DVWA on Kali | 🧪 Performed SQLi (extraction demo) + showed prevention with prepared statements 💥 Stored &amp; Reflected XSS → mitigations: input validation &amp; CSP 🔁 Built CSRF demo → showcased token-based protection 📂 LFI &amp; RFI tests (sensitive file read &amp; remote execution scenarios) | 🔍 Intercepted &amp; modified login requests
